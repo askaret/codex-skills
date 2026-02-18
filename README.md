@@ -8,7 +8,7 @@ It will create:
 
 ## Install
 1) Copy/unzip into `<root>` (your workspace root)
-2) Start Codex from `<root>` for polyrepo work
+2) Start Codex, VSCode or whatever IDE you prefer from `<root>` for polyrepo work
 3) Run `$agents-bootstrap-layout` (safe; does not overwrite)
 4) Run `$agents-init`
 
